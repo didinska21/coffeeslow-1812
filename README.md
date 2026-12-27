@@ -6,3 +6,17 @@
 
 The coffee machine's own excuse for being slow on Monday morning,
 written by `main.py` to `/output/entry.txt`.
+
+## The line
+
+> I'm warming up, not stalling: you slept 5 hours, I sat cold for 61 — and somehow I'm still the one expected to save the department.
+
+## Why it works
+
+The machine wins the argument with arithmetic: five hours of sleep
+against sixty-one hours sitting cold since Friday, yet somehow the
+coffee machine is the one expected to save the department. It is the
+Monday-morning standoff everyone recognises, told from the other side
+of the counter, with the punch saved for the last clause. Stdlib-only
+Python; running `main.py` creates `/output/` and writes the
+131-character line exactly, with no trailing newline.

@@ -9,7 +9,7 @@ written by `main.py` to `/output/entry.txt`.
 
 ## The line
 
-> I'm warming up, not stalling: you slept 5 hours, I sat cold for 61 — and somehow I'm still the one expected to save the department.
+> I'm warming up, not stalling: you slept 5 hours, I sat cold for 61 — somehow I'm still expected to save the whole department by 9:04.
 
 ## Why it works
 
@@ -19,4 +19,4 @@ coffee machine is the one expected to save the department. It is the
 Monday-morning standoff everyone recognises, told from the other side
 of the counter, with the punch saved for the last clause. Stdlib-only
 Python; running `main.py` creates `/output/` and writes the
-131-character line exactly, with no trailing newline.
+133-character line exactly, with no trailing newline.

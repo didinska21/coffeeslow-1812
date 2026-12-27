@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-LINE = "I'm warming up, not stalling: you slept 5 hours, I sat cold for 61 — and somehow I'm still the one expected to save the department."
+LINE = "I'm warming up, not stalling: you slept 5 hours, I sat cold for 61 — somehow I'm still expected to save the whole department by 9:04."
 
 
 def main() -> None:
